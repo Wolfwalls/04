@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buttons</title>
+    <style>
+      /*Specifically targets the element with the id of bootun*/
+      #bootun {
+        display: block;
+        width: 100%;
+        height: 3em;
+        border-radius: 60px;
+        background-color: purple;
+        color: orange;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>This page is about buttons!</h1>
+    <button onclick="add_one()" id="bootun">CLICK ME!!</button>
+    <button onClick="reset()" id="reset">Reset</button>
+
+    <a href="./"><button>CLICK ME to go back to the home page</button></a>
+    <script>
+      let count = 0;
+      function add_one() {
+        count += 1;
+        document.getElementById("bootun").innerHTML = count;
+      }
+      function reset() {
+        count = 0;
+        document.getElementById("bootun").innerHTML = "Click me!";
+      }
+    </script>
+  </body>
+</html>

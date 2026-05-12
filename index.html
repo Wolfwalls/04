@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tabels</title>
+    <style>
+      /* THis is a css comment*/
+      /* THis is technically css */
+      /* THis rule targets tables, th, and td elements, the one below only targets tables. */
+      table,
+      th,
+      td {
+        border: 1px solid orange;
+      }
+      table {
+        border-collapse: collapse;
+      }
+      /*This rule is for th and td elements*/
+      th,
+      td {
+        padding: 15px;
+        text-align: center;
+      }
+      thead {
+        background-color: lightgray;
+        border: 3px solid red;
+      }
+      tbody {
+        background-color: black;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>This page is about tables</h1>
+    <ul>
+      <li>
+        <a href="./button.html">Buttons</a>
+      </li>
+    </ul>
+    <table>
+      <!--all tables start with the table tag-->
+      <thead>
+        <tr>
+          <!--All tables neeed table rows-->
+          <th>Season</th>
+
+          <th>Sunday</th>
+          <!--Inside a table row, usually the first row is a header row-->
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wenesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+          <th>Saturday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>winter</td>
+          <td>Closed</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>10-2</td>
+        </tr>
+        <tr>
+          <td>spring</td>
+          <td>Closed</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>10-2</td>
+        </tr>
+        <tr>
+          <td>summer</td>
+          <td>Closed</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>10-2</td>
+        </tr>
+        <tr>
+          <td>fall</td>
+          <td>Closed</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>9-5</td>
+          <td>10-2</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>
